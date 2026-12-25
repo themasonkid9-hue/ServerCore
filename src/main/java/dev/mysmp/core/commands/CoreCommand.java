@@ -262,10 +262,11 @@ public final class CoreCommand implements CommandExecutor, TabCompleter {
         }
         lastMessaged.put(sender.getUniqueId(), target.getUniqueId());
         lastMessaged.put(target.getUniqueId(), sender.getUniqueId());
+        String escapedMessage = MiniMessage.miniMessage().escapeTags(text);
         plugin.messages().send(sender, "message-sent", Map.of("player", target.getName(),
-                "message", MiniMessage.escapeTags(text)));
+                "message", escapedMessage));
         plugin.messages().send(target, "message-received", Map.of("player", sender.getName(),
-                "message", MiniMessage.escapeTags(text)));
+                "message", escapedMessage));
     }
 
     private void toggleIgnore(Player player, String[] args) {
