@@ -1,0 +1,53 @@
+name: MySMPCore
+version: 1.0.0
+main: dev.mysmp.core.MySMPCore
+api-version: '1.21'
+description: Original essentials and SMP features for Paper.
+author: MySMPCore
+commands:
+  spawn: {description: Teleport to server spawn}
+  setspawn: {description: Set server spawn}
+  home: {description: Teleport to a home, usage: /home <name>}
+  sethome: {description: Set a home, usage: /sethome <name>}
+  delhome: {description: Delete a home, usage: /delhome <name>}
+  homes: {description: View your homes}
+  tpa: {description: Request to teleport to a player, usage: /tpa <player>}
+  tpahere: {description: Ask a player to teleport to you, usage: /tpahere <player>}
+  tpaccept: {description: Accept a teleport request}
+  tpdeny: {description: Deny a teleport request}
+  rtp: {description: Open random teleport menu}
+  warp: {description: Teleport to a warp, usage: /warp <name>}
+  setwarp: {description: Create a warp, usage: /setwarp <name>}
+  delwarp: {description: Delete a warp, usage: /delwarp <name>}
+  warps: {description: View available warps}
+  msg: {description: Send a private message, usage: /msg <player> <message>}
+  r: {description: Reply to a private message, usage: /r <message>}
+  ignore: {description: Toggle ignoring a player, usage: /ignore <player>}
+  settings: {description: Open the admin settings GUI}
+  mycore: {description: MySMPCore administration}
+permissions:
+  mycore.spawn: {default: true}
+  mycore.setspawn: {default: op}
+  mycore.home: {default: true}
+  mycore.sethome: {default: true}
+  mycore.delhome: {default: true}
+  mycore.homes: {default: true}
+  mycore.homes.5: {default: false}
+  mycore.homes.10: {default: false}
+  mycore.tpa: {default: true}
+  mycore.tpahere: {default: true}
+  mycore.tpaccept: {default: true}
+  mycore.tpdeny: {default: true}
+  mycore.rtp: {default: true}
+  mycore.warp: {default: true}
+  mycore.setwarp: {default: op}
+  mycore.delwarp: {default: op}
+  mycore.warps: {default: true}
+  mycore.msg: {default: true}
+  mycore.r: {default: true}
+  mycore.ignore: {default: true}
+  mycore.admin.settings: {default: op}
+  mycore.admin:
+    default: op
+  mycore.admin.bypass.combat:
+    default: op

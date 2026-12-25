@@ -1,0 +1,61 @@
+# Phase 1 defaults. Optional feature sections are gated at startup.
+features:
+  spawn: true
+  homes: true
+  tpa: true
+  rtp: true
+  warps: true
+  chat: true
+  scoreboard: true
+  combat: true
+
+teleport:
+  warmup-seconds: 3
+  cancel-on-move: true
+  cancel-on-damage: true
+  rtp-cooldown-seconds: 300
+  rtp-radius: 5000
+  rtp-worlds: [world, world_nether, world_the_end]
+
+homes:
+  default-limit: 3
+  permission-limits:
+    - permission: mycore.homes.5
+      limit: 5
+    - permission: mycore.homes.10
+      limit: 10
+
+tpa:
+  expiry-seconds: 60
+
+combat:
+  enabled: true
+  tag-seconds: 15
+  block-commands: [spawn, home, tpa, tpahere, rtp, warp]
+  ender-pearl-cooldown-seconds: 10
+  totem-cooldown-seconds: 0
+  combat-log-death: true
+  disable-lunge-in-combat: true
+
+chat:
+  format: "<gray>[</gray><white>{player}</white><gray>]</gray> <reset>{message}"
+  join-message: "<green>+ {player} joined."
+  quit-message: "<red>- {player} left."
+  death-message: "<gray>{message}</gray>"
+
+scoreboard:
+  enabled: true
+  title: "<aqua><bold>MySMP</bold></aqua>"
+  lines:
+    - "<gray>{date}</gray>"
+    - "<white>{player}</white>"
+    - "<gray>Ping: <white>{ping}</white>"
+    - "<gray>World: <white>{world}</white>"
+    - "<gray>Combat: {combat}</gray>"
+    - "<dark_gray>play.example.net</dark_gray>"
+tab:
+  enabled: true
+  format: "<gray>{player}</gray>"
+
+settings-gui:
+  title: "<dark_aqua>MySMPCore Settings"
